@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://evertonafonso.vercel.app/">
+  <a target="_blank" href="https://evertonafonso.vercel.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./images/header-dark.svg">
       <img src="./images/header-light.svg" width="100%" alt="Everton Afonso, Full Stack Developer. I build fast, secure e-commerce storefronts for enterprise brands. 5+ years in e-commerce, 25+ storefronts shipped, −20% LCP and CLS at Samsung Argentina, 5 VTEX accounts owned.">
@@ -17,9 +17,9 @@
 </p>
 
 <p align="center">
-  <a href="https://evertonafonso.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF5E00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/evertonotavioafonso"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:evertonafonso0@gmail.com"><img src="https://img.shields.io/badge/evertonafonso0@gmail.com-16140F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a target="_blank" href="https://evertonafonso.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF5E00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a target="_blank" href="https://www.linkedin.com/in/evertonotavioafonso"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn"/></a>
+  <a target="_blank" href="mailto:evertonafonso0@gmail.com"><img src="https://img.shields.io/badge/evertonafonso0@gmail.com-16140F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
